@@ -1,0 +1,7 @@
+{
+  "patch_size": 15,
+  "omega": 0.95,
+  "t0": 0.1,
+  "guide_radius": 40,
+  "guide_eps": 0.001
+}
